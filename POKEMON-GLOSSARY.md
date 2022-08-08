@@ -15,5 +15,6 @@ It [evolves](https://bulbapedia.bulbagarden.net/wiki/Evolution) into [Wartortle]
 ![thumb-491986](https://user-images.githubusercontent.com/108202250/183357102-f4f5e269-9a8c-4701-b8dd-834b0567b49e.png)
 Rowlet ([Japanese](https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_Pok%C3%A9mon_names): モクロー Mokuroh) is a dual-type [Grass](https://bulbapedia.bulbagarden.net/wiki/Grass_(type))/[Flying](https://bulbapedia.bulbagarden.net/wiki/Flying_(type)) [Pokémon](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_(species)) introduced in [Generation VII](https://bulbapedia.bulbagarden.net/wiki/Generation_VII).
 
-It [evolves](https://bulbapedia.bulbagarden.net/wiki/Evolution) into [Dartrix](https://bulbapedia.bulbagarden.net/wiki/Dartrix_(Pok%C3%A9mon)) starting at [level](https://bulbapedia.bulbagarden.net/wiki/Level) 17, which evolves into [Decidueye](https://bulbapedia.bulbagarden.net/wiki/Decidueye_(Pok%C3%A9mon)) starting at either level 34 outside of [Hisui](https://bulbapedia.bulbagarden.net/wiki/Hisui), or level 36 in Hisui.
+It [evolves](https://bulbapedia.bulbagarden.net/wiki/Evolution) into [Dartrix](https://bulbapedia.bulbagarden.net/wiki/Dartrix_(Pok%C3%A9mon)) starting at [level](https://bulbapedia.bulbagarden.net/wiki/Level) 17, which evolves into [Decidueye](https://bulbapedia.bulbagarden.net/wiki/Decidueye_(Pok%C3%A9mon)) starting at either level 34 outside of [Hisui](https://bulbapedia.bulbagarden.net/wiki/Hisui), or level 36 in Hisu.
 
+All information is from [https://bulbagarden.net/](https://bulbagarden.net/) 
